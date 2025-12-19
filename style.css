@@ -1,0 +1,109 @@
+body {
+  font-family: 'Cairo', sans-serif;
+  background: linear-gradient(to bottom right, #ffd1e0, #fff5f8);
+  margin: 0;
+  padding: 0;
+  color: #333;
+  text-align: center;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+header {
+  background: #ffb3c6;
+  color: white;
+  padding: 20px 0;
+  font-size: 22px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-container {
+  margin-top: 100px;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 400px;
+  margin-inline: auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  animation: fadeIn 1s ease-in;
+}
+
+.login-container input {
+  width: 80%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.login-container button {
+  background-color: #ff6fa3;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.login-container button:hover { background-color: #ff497d; }
+
+.subtitle { color: #777; margin-bottom: 10px; }
+
+.memories { margin: 30px auto; max-width: 800px; padding: 10px; }
+.memory {
+  background: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  text-align: right;
+  animation: fadeUp 1s ease-in;
+}
+.memory h3 { color: #ff6fa3; margin-top: 0; }
+
+.gallery { margin-top: 40px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+.gallery img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+.gallery img:hover { transform: scale(1.05); }
+
+footer { margin-top: 40px; padding: 15px; }
+footer button {
+  background-color: #ffb3c6;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+footer button:hover { transform: scale(1.1); }
+
+@keyframes fadeIn { from {opacity:0; transform:translateY(20px);} to{opacity:1; transform:translateY(0);} }
+@keyframes fadeUp { from {opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+
+#hearts-container {
+  position: fixed;
+  bottom: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none; overflow: hidden;
+}
+.heart {
+  position: absolute;
+  bottom: -10px;
+  color: #ff6fa3;
+  font-size: 20px;
+  opacity: 0.8;
+  animation: float 6s linear infinite;
+}
+@keyframes float {
+  0% { transform: translateY(0) scale(1); opacity:1; }
+  100% { transform: translateY(-100vh) scale(1.5); opacity:0; }
+}
